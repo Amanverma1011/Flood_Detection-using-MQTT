@@ -1,0 +1,5 @@
+paho-mqtt
+flask
+gspread
+oauth2client
+pandas
